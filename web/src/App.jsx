@@ -11,7 +11,7 @@ function App() {
     <>
       <div>
         <a
-          href="https://www.google.com/search?q=telegram+bot+apis&sca_esv=286534660d0b6d5d&sxsrf=ANbL-n7K-v65HlQNhayZ5iDEgABLTTMULA%3A1772736982546&source=hp&ei=1tGpacfNH4a60PEP1OGkuAM&iflsig=AFdpzrgAAAAAaanf5rInxA0W3P-c9fo9lggWBaPzd5xb&oq=telegram+bot+a&gs_lp=Egdnd3Mtd2l6Ig50ZWxlZ3JhbSBib3QgYSoCCAAyChAjGIAEGCcYigUyBRAAGIAEMgUQABiABDIFEAAYgAQyChAAGIAEGBQYhwIyBRAAGIAEMgUQABiABDIKEAAYgAQYFBiHAjIFEAAYgAQyBRAAGIAESJodUABYvhdwA3gAkAEAmAFgoAHMCaoBAjE3uAEDyAEA-AEBmAIUoAL8CcICBBAjGCfCAgoQABiABBhDGIoFwgIQEAAYgAQYsQMYQxiDARiKBcICDRAAGIAEGLEDGEMYigXCAg4QLhiABBixAxjRAxjHAcICCxAAGIAEGJECGIoFwgINEAAYgAQYsQMYFBiHAsICEBAAGIAEGLEDGIMBGBQYhwKYAwCSBwIyMKAHrYUBsgcCMTe4B_IJwgcGMi4xNy4xyAcjgAgA&sclient=gws-wiz"
+          href="https://core.telegram.org/bots/api"
           target="_blank"
           rel="noreferrer"
         >
